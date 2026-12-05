@@ -1,0 +1,20 @@
+project:
+  organism: Escherichia coli
+  antibiotics:
+    - ampicillin
+    - ciprofloxacin
+  primary_data_source: CABBAGE
+
+preprocessing:
+  sample_id_column: BioSample_ID
+  genotype_marker_column: genotype-amr_element_symbol
+  preserve_raw_phenotype_records: true
+  preserve_mic_censoring_qualifiers: true
+
+lineage_evaluation:
+  method: PopPUNK
+  repeated_splits: 10
+  target_proportions:
+    model_fit: 0.70
+    calibration: 0.15
+    test: 0.15

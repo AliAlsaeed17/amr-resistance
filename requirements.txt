@@ -1,0 +1,9 @@
+pandas>=2.2,<4
+numpy>=2.0,<3
+jupyterlab>=4.2
+notebook>=7.2
+ipykernel>=6.29
+matplotlib>=3.9
+scikit-learn>=1.5
+scipy>=1.13
+pyyaml>=6.0
